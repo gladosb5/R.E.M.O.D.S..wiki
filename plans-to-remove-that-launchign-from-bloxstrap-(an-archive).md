@@ -9,4 +9,5 @@ Additionally, the reality is that most people are just using it to farm stuff in
 So, be warned. If you depend on this feature in some way, you will need to start using something else. There's a lot of other solutions available to accomplish this if you need, Bloxstrap certainly is not the only one, and it'll likely be better for you anyway.
 
 notes from gladosb5: just use multirbx heres a download link (no viruses actualyl)
-[(yes)](https://upladis.glados.pro//file/67cebd54ee044.zip)
+if it doesnt work then cry to your mother, after that search it up online
+[(here)](https://upladis.glados.pro//file/67cebd54ee044.zip)
